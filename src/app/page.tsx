@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarStyleMinimal from '@/components/navbar/NavbarStyleMinimal';
@@ -10,7 +10,7 @@ import TeamCardTwo from '@/components/sections/team/TeamCardTwo';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import ContactSplit from '@/components/sections/contact/ContactSplit';
 import FooterSocial from '@/components/sections/footer/FooterSocial';
-import { Award, Calendar, Crown, Flag, Handshake, Star, Trophy, Users } from "lucide-react";
+import { Award, Calendar, Crown, Flag, Handshake, Star, Trophy, Users, Twitter, Linkedin, Globe } from "lucide-react";
 
 export default function Home() {
   return (
@@ -160,11 +160,11 @@ export default function Home() {
               imageAlt: "Carlos Rodriguez portrait",
               socialLinks: [
                 {
-                  icon: "Twitter",
+                  icon: Twitter,
                   url: "https://twitter.com/carloscoach"
                 },
                 {
-                  icon: "Linkedin",
+                  icon: Linkedin,
                   url: "https://linkedin.com/in/carlosrodriguez"
                 }
               ]
@@ -178,11 +178,11 @@ export default function Home() {
               imageAlt: "Maria Santos portrait",
               socialLinks: [
                 {
-                  icon: "Twitter",
+                  icon: Twitter,
                   url: "https://twitter.com/mariasports"
                 },
                 {
-                  icon: "Linkedin",
+                  icon: Linkedin,
                   url: "https://linkedin.com/in/mariasantos"
                 }
               ]
@@ -196,11 +196,11 @@ export default function Home() {
               imageAlt: "Joan Martinez portrait",
               socialLinks: [
                 {
-                  icon: "Twitter",
+                  icon: Twitter,
                   url: "https://twitter.com/joanacademy"
                 },
                 {
-                  icon: "Globe",
+                  icon: Globe,
                   url: "https://barcelonayouth.com"
                 }
               ]
@@ -319,22 +319,22 @@ export default function Home() {
           ]}
           socialLinks={[
             {
-              icon: "Twitter",
+              icon: Twitter,
               href: "https://twitter.com/fcbarcelona",
               ariaLabel: "Barcelona FC Twitter"
             },
             {
-              icon: "Instagram",
+              icon: Linkedin,
               href: "https://instagram.com/fcbarcelona",
               ariaLabel: "Barcelona FC Instagram"
             },
             {
-              icon: "Facebook",
+              icon: Globe,
               href: "https://facebook.com/fcbarcelona",
               ariaLabel: "Barcelona FC Facebook"
             },
             {
-              icon: "Youtube",
+              icon: Globe,
               href: "https://youtube.com/fcbarcelona",
               ariaLabel: "Barcelona FC YouTube"
             }
